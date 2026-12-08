@@ -1,0 +1,1227 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Carta · MESONES CALETA ARENAS</title>
+<style>
+:root{--bg:#F7F7F8;--surface:#FFF;--border:#E4E4E7;--text:#18181B;--muted:#71717A;--accent:#6D4AFF;--accent-soft:#F0ECFF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:20px 16px 12px}
+.cabeza{max-width:720px;margin:0 auto}
+h1{margin:0;font-size:24px;font-weight:600}
+.sub{margin:2px 0 0;color:var(--muted);font-size:13px}
+.mesa{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13px}
+.mesa[hidden]{display:none}
+nav{display:flex;gap:8px;overflow-x:auto;margin-top:12px;padding-bottom:4px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--border);border-radius:999px;color:var(--text);text-decoration:none;background:var(--surface);font-size:14px}
+.chip:active{background:var(--accent-soft);color:var(--accent)}
+main{max-width:720px;margin:0 auto;padding:16px}
+.tarjeta{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin-bottom:16px;scroll-margin-top:16px}
+h2{margin:0 0 4px;font-size:18px;font-weight:600}
+.fecha{color:var(--muted);font-weight:400;font-size:13px}
+.lista{list-style:none;margin:0;padding:0}
+.lista>li{padding:12px 0;border-top:1px solid var(--border)}
+.lista>li:first-child{border-top:0}
+.fila{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+h3{margin:0;font-size:16px;font-weight:600}
+.m{font-variant-numeric:tabular-nums;white-space:nowrap}
+.precio{font-weight:600}
+.desc{margin:4px 0 0;color:var(--muted)}
+.detalle{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.detalle strong{color:var(--text);font-weight:600}
+.suma{white-space:nowrap}
+.tamanos{list-style:none;margin:6px 0 0;padding:0;font-size:14px;color:var(--muted)}
+.tamanos li{display:flex;justify-content:space-between;padding:2px 0}
+.con-foto{display:flex;gap:12px;align-items:flex-start}
+.con-foto .cuerpo{flex:1;min-width:0}
+.foto{flex:none;width:88px;height:88px;border-radius:10px;object-fit:cover;background:var(--bg)}
+.vacia{text-align:center;color:var(--muted);padding:40px 0}
+footer{max-width:720px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);font-size:12px;text-align:center}
+.portada{display:block;width:100%;height:clamp(140px,32vw,240px);object-fit:cover;background:var(--border)}
+.marca{display:flex;align-items:center;gap:12px}
+.logo{flex:none;width:64px;height:64px;border-radius:12px;object-fit:contain}
+.contacto{margin:0 0 8px;font-size:13px;line-height:1.7}
+.contacto a{color:inherit}
+:root{--accent:#1E2A44;--accent-soft:rgba(30,42,68,.12);--marca:#1E2A44;--marca-texto:#FFFFFF}
+header{background:var(--marca);color:var(--marca-texto);border-bottom:0}
+header .sub{color:inherit;opacity:.85}
+header .chip{background:transparent;color:inherit;border-color:rgba(255,255,255,.4)}
+header .chip:active{background:rgba(255,255,255,.15);color:inherit}
+header .mesa{background:rgba(255,255,255,.18);color:inherit}
+.tarjeta h2{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="cabeza">
+    <div class="marca"><img class="logo" src="fotos/logo-525f06a9183591fb.jpg" alt="Logo de MESONES CALETA ARENAS" width="64" height="64"><div><h1>MESONES CALETA ARENAS</h1>
+    <p class="sub">Restaurante · Carta</p></div></div>
+    <span class="mesa" id="mesa" hidden></span>
+    <nav aria-label="Categorías"><a class="chip" href="#c1">Otros</a><a class="chip" href="#c2">Entradas calientes</a><a class="chip" href="#c3">Entradas frías</a><a class="chip" href="#c4">Copones fríos</a><a class="chip" href="#c5">Pescados</a><a class="chip" href="#c6">Carnes</a><a class="chip" href="#c7">Pastas y arroces</a><a class="chip" href="#c8">Chupes</a><a class="chip" href="#c9">Sopas</a><a class="chip" href="#c10">Ensaladas</a><a class="chip" href="#c11">Postres</a><a class="chip" href="#c12">Empanadas XL</a><a class="chip" href="#c13">Empanadas 15 cm</a><a class="chip" href="#c14">Tablas y para compartir</a><a class="chip" href="#c15">Churrascos</a><a class="chip" href="#c16">Vinos</a><a class="chip" href="#c17">Vinos espumantes</a><a class="chip" href="#c18">Bebidas y jugos</a><a class="chip" href="#c19">Cervezas</a><a class="chip" href="#c20">Micheladas</a><a class="chip" href="#c21">Cócteles</a><a class="chip" href="#c22">Licores</a><a class="chip" href="#c23">Cortitos</a></nav>
+  </div>
+</header>
+<main>
+    <section class="tarjeta" id="c1">
+      <h2>Otros</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Agua mineral</h3><span class="m precio">$1.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Bebida</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Hamburguesa clásica</h3><span class="m precio">$8.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Papas fritas</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pizza familiar</h3><span class="m precio">$14.000</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c2">
+      <h2>Entradas calientes</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Camarones al pil pil</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Almejas a la parmesana</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Maltones a la parmesana</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Camarones al ajillo</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ostiones a la parmesana</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Machas a la parmesana</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c3">
+      <h2>Entradas frías</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Ceviche salmón martini</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Palta acevichada</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Palta cardenal</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Almejas salsa verde martini</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Almejas frescas ½ concha</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Piure en salsa verde</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Maltones a la chalaca</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Erizos en salsa verde</h3><span class="m precio">$14.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Locos mayo</h3><span class="m precio">$14.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c4">
+      <h2>Copones fríos</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Copón ceviche mixto Caleta Arenas</h3><span class="m precio">$14.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Copón mariscos crudos</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c5">
+      <h2>Pescados</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Merluza frita</h3><span class="m precio">$9.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Merluza apanada</h3><span class="m precio">$9.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Merluza plancha</h3><span class="m precio">$10.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Merluza mantequilla</h3><span class="m precio">$11.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Merluza a lo pobre</h3><span class="m precio">$12.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salmón frito</h3><span class="m precio">$11.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salmón plancha</h3><span class="m precio">$11.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salmón mantequilla</h3><span class="m precio">$12.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salmón a lo pobre</h3><span class="m precio">$12.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Congrio frito</h3><span class="m precio">$11.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Congrio plancha</h3><span class="m precio">$12.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Congrio mantequilla</h3><span class="m precio">$13.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Congrio a lo pobre</h3><span class="m precio">$13.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Reineta frita</h3><span class="m precio">$10.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Reineta apanada</h3><span class="m precio">$10.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Reineta plancha</h3><span class="m precio">$11.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Reineta mantequilla</h3><span class="m precio">$12.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Reineta a lo pobre</h3><span class="m precio">$12.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c6">
+      <h2>Carnes</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Ave milanesa</h3><span class="m precio">$9.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ave kapsui</h3><span class="m precio">$9.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ave plancha</h3><span class="m precio">$10.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ave a lo pobre</h3><span class="m precio">$11.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cerdo plancha</h3><span class="m precio">$9.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cerdo mostaza</h3><span class="m precio">$10.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cerdo a lo pobre</h3><span class="m precio">$11.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Vacuno plancha</h3><span class="m precio">$11.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Vacuno miñón</h3><span class="m precio">$12.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Vacuno a lo pobre</h3><span class="m precio">$12.500</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Vacuno mar azul</h3><span class="m precio">$14.900</span></div>
+        
+        <p class="detalle"><strong>Acompañamiento</strong> (elige 1): Arroz · Puré · Vegetales salteados · Papas mayo · Papas rústicas · Papas salteadas · Ensalada surtida</p>
+        <p class="detalle"><strong>Extras</strong> (elige hasta 2): Papas fritas <span class="suma">+$1.000</span> · Papas duquesas <span class="suma">+$1.000</span></p>
+        <p class="detalle"><strong>Salsa de la casa</strong> (elige 1 (opcional)): Alcaparras <span class="suma">+$2.900</span> · Menier <span class="suma">+$2.900</span> · Champiñón <span class="suma">+$2.900</span> · Camarón <span class="suma">+$3.900</span> · Camarón champiñón <span class="suma">+$3.900</span> · Margarita <span class="suma">+$3.900</span> · Camarón con locos al pil pil <span class="suma">+$4.900</span></p>
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c7">
+      <h2>Pastas y arroces</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine salsa champiñón</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine salsa boloñesa</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine a la marinera</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine salsa camarón</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine salsa de jaiba</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fettuccine salsa de centolla</h3><span class="m precio">$13.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Arroz con mariscos</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Paella</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c8">
+      <h2>Chupes</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Chupe de mariscos</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chupe de camarón</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chupe de jaiba</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chupe de ostión</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chupe de centolla</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chupe de locos</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c9">
+      <h2>Sopas</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Mini consomé de mariscos</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Maltones al vapor</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Paila marina</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Caldillo de congrio</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pulmay</h3><span class="m precio">$11.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c10">
+      <h2>Ensaladas</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Ensalada individual</h3><span class="m precio">$4.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ensalada familiar</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ensalada vegetariana</h3><span class="m precio">$9.900</span></div>
+        <p class="desc">2 hamburguesas de soya, lechuga, tomate, palta, palmitos, aceitunas, huevo duro</p>
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c11">
+      <h2>Postres</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Panqueques celestino</h3><span class="m precio">$6.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Panqueques Alaska</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Copa helado</h3><span class="m precio">$4.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Papayas a la crema</h3><span class="m precio">$5.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Higo con nuez</h3><span class="m precio">$5.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Duraznos a la crema</h3><span class="m precio">$3.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tiramisú</h3><span class="m precio">$5.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c12">
+      <h2>Empanadas XL</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL queso</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL mariscos</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL choclo champiñón queso</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL aceituna champiñón queso</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL carne picada</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL camarón queso</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL jaiba queso</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL ostión queso</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL centolla queso</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL pulpo queso</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada XL locos queso</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c13">
+      <h2>Empanadas 15 cm</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm mariscos</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm choclo champiñón queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm aceituna champiñón queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm carne picada</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm camarón queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm jaiba queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm ostión queso</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm centolla queso</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm pulpo queso</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Empanada 15 cm locos queso</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c14">
+      <h2>Tablas y para compartir</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Tabla marina 2 personas</h3><span class="m precio">$24.900</span></div>
+        <p class="desc">2 copas de ceviche, 2 mini chupes, 2 almejas parmesana, 2 camarones pil pil, 2 calamares romana, 2 empanadas camarón queso y chicharrón de pescado</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tabla marina 4 personas</h3><span class="m precio">$42.900</span></div>
+        <p class="desc">4 copas de ceviche, 4 mini chupes, 4 almejas parmesana, 4 camarones pil pil, 4 calamares romana, 4 empanadas camarón queso y chicharrón de pescado</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tabla marina 6 personas</h3><span class="m precio">$56.900</span></div>
+        <p class="desc">6 copas de ceviche, 6 mini chupes, 6 almejas parmesana, 6 camarones pil pil, 6 calamares romana, 6 empanadas camarón queso y chicharrón de pescado</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chorrillana 2 personas</h3><span class="m precio">$24.900</span></div>
+        <p class="desc">Papas fritas, vacuno, cerdo, pollo, longanizas, vienesas, cebolla caramelizada, 2 huevos y 1 copa de ceviche</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chorrillana 4 personas</h3><span class="m precio">$39.900</span></div>
+        <p class="desc">Papas fritas, vacuno, cerdo, pollo, longanizas, vienesas, cebolla caramelizada, 4 huevos y 2 copas de ceviche</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chorrillana 6 personas</h3><span class="m precio">$52.900</span></div>
+        <p class="desc">Papas fritas, vacuno, cerdo, pollo, longanizas, vienesas, cebolla caramelizada, 6 huevos y 3 copas de ceviche</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tridente de camarones</h3><span class="m precio">$24.900</span></div>
+        <p class="desc">Camarones al pil pil, camarones apanados en panko y ceviche de camarones</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Camarones apanados en panko</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tabla mar y tierra</h3><span class="m precio">$24.900</span></div>
+        <p class="desc">Vacuno, cerdo, pollo, camarones al pil pil, champiñones salteados y chupe de jaiba</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Especial tres carnes</h3><span class="m precio">$14.900</span></div>
+        <p class="desc">Vacuno, cerdo y pollo</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salchipapas individual</h3><span class="m precio">$5.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Salchipapas familiar</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Papas fritas individual</h3><span class="m precio">$4.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Papas fritas familiar</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c15">
+      <h2>Churrascos</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Churrasco Barros Luco</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Churrasco italiano</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Churrasco chacarero</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Churrasco porteño</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c16">
+      <h2>Vinos</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Botellín vino 187cc</h3><span class="m precio">$2.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Botellín vino 375cc</h3><span class="m precio">$5.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>120 ¾</h3><span class="m precio">$7.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>120 Tres Medallas ¾</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Santa Emiliana ¾</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>M. de Rengo ¾</h3><span class="m precio">$8.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>M. de Rengo ¾ reserva</h3><span class="m precio">$11.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Oveja Negra ¾ reserva</h3><span class="m precio">$9.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Oveja Negra ¾ gran reserva</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Casillero del Diablo ¾</h3><span class="m precio">$12.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Toro de Piedra ¾ reserva</h3><span class="m precio">$14.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Toro de Piedra ¾ gran reserva</h3><span class="m precio">$19.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c17">
+      <h2>Vinos espumantes</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Espumante 375cc</h3><span class="m precio">$6.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Valdivieso ¾</h3><span class="m precio">$10.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Riccadonna ¾</h3><span class="m precio">$22.900</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c18">
+      <h2>Bebidas y jugos</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Bebida lata 250cc</h3><span class="m precio">$2.500</span></div>
+        
+        <p class="detalle"><strong>Sabor bebida</strong> (elige 1): Coca-Cola · Coca-Cola Zero · Pepsi · Crush · Crush Zero · Canada Dry Tónica · Fanta · Fanta Pomelo · Sprite · Inca Kola</p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Bebida express 237cc</h3><span class="m precio">$2.000</span></div>
+        <p class="desc">Sabor variado (según lo que llegue)</p>
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Café o té</h3><span class="m precio">$2.000</span></div>
+        
+        <p class="detalle"><strong>Café o té</strong> (elige 1): Café · Té</p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Agua mineral 500cc</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Limonada</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Limonada menta jengibre</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Limonada frozen</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Limonada brasileña</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Jugo natural</h3><span class="m precio">$3.500</span></div>
+        
+        <p class="detalle"><strong>Sabor jugo</strong> (elige 1): Frutilla · Piña · Frambuesa</p>
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c19">
+      <h2>Cervezas</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>austral calafate</h3><span class="m precio">$4.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>DOLBEK</h3><span class="m precio">$4.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pitcher artesanal 1,6 L</h3><span class="m precio">$11.900</span></div>
+        
+        <p class="detalle"><strong>Cerveza pitcher artesanal</strong> (elige 1): Urko · Torobayo · Calafate</p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pitcher 1,6 L</h3><span class="m precio">$8.900</span></div>
+        
+        <p class="detalle"><strong>Cerveza pitcher</strong> (elige 1): Heineken · Cristal · Royal</p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Schop o botella 500cc</h3><span class="m precio">$4.500</span></div>
+        
+        <p class="detalle"><strong>Cerveza schop</strong> (elige 1): Urko · Dolbek · Calafate · Torobayo · Miel</p>
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Corona 330cc</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Sol 330cc</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cerveza sin alcohol 330cc</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Miller 330cc</h3><span class="m precio">$3.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cuello Negro 330cc</h3><span class="m precio">$4.500</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c20">
+      <h2>Micheladas</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Michelada artesanal ½</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Miche almeja</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Miche mar (piure y almejas)</h3><span class="m precio">$6.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Miche camarón</h3><span class="m precio">$6.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Michelada sin alcohol</h3><span class="m precio">$4.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Michelada Corona</h3><span class="m precio">$4.500</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c21">
+      <h2>Cócteles</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Caipiriña</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pisco sour</h3><span class="m precio">$5.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Pisco sour peruano Catedral</h3><span class="m precio">$7.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Vaina</h3><span class="m precio">$5.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Whiskey sour</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Amaretto sour</h3><span class="m precio">$5.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tropical gin</h3><span class="m precio">$7.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Gin tonic</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tom Collins</h3><span class="m precio">$5.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Laguna azul</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Mojito cubano</h3><span class="m precio">$5.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ramazzotti</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ramazzotti sin alcohol</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Aperol</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Negroni</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Clavo oxidado</h3><span class="m precio">$6.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Ruso blanco</h3><span class="m precio">$9.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Orgasmo</h3><span class="m precio">$6.900</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Piña colada</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Tequila margarita</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Mojito de sabores</h3><span class="m precio">$6.000</span></div>
+        
+        <p class="detalle"><strong>Sabor mojito</strong> (elige 1): Frambuesa · Mango · Maracuyá · Frutilla</p>
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c22">
+      <h2>Licores</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Mistral 35°</h3><span class="m precio">$4.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Mistral Nobel 40°</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Johnnie Walker Red</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Johnnie Walker Black</h3><span class="m precio">$8.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Johnnie Walker Double Black</h3><span class="m precio">$9.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Jack Daniel&#039;s</h3><span class="m precio">$8.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Chivas Regal</h3><span class="m precio">$8.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Fernet Branca</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Araucano</h3><span class="m precio">$6.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Jägermeister</h3><span class="m precio">$7.000</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+    <section class="tarjeta" id="c23">
+      <h2>Cortitos</h2>
+      <ul class="lista">
+      <li class="producto">
+        <div class="fila"><h3>Cortito menta</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cortito tequila</h3><span class="m precio">$2.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cortito araucano</h3><span class="m precio">$2.500</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cortito bitter con manzanilla</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      <li class="producto">
+        <div class="fila"><h3>Cortito Jägermeister</h3><span class="m precio">$3.000</span></div>
+        
+        
+      </li>
+      </ul>
+    </section>
+</main>
+<footer><p class="contacto">Crescente Errazuris #796 · <a href="tel:+56934381624">+56934381624</a> · <a href="https://www.instagram.com/mesonesdevaletaarenaseafood/" rel="noopener">@mesonesdevaletaarenaseafood</a></p>Precios en pesos chilenos. Carta actualizada el 08-12-2026 a las 17:19.<br>Para pedir, llama al garzón o acércate a la caja.</footer>
+<script>
+(function(){var m=new URLSearchParams(location.search).get("mesa");if(!m)return;var e=document.getElementById("mesa");e.textContent=m.slice(0,30);e.hidden=false;})();
+</script>
+</body>
+</html>
